@@ -1,0 +1,14 @@
+{
+  "name": "squad-quest-arcadebit",
+  "version": "1.0.0",
+  "description": "Squad Quest for Cytron ARCADE:BIT",
+  "scripts": {
+    "setup": "pxt target arcade && pxt install",
+    "build": "pxt build --cloud && node -e \"require('fs').copyFileSync('built/binary.hex','SquadQuest-ARCADEBIT.hex')\" && echo Built SquadQuest-ARCADEBIT.hex"
+  },
+  "private": true,
+  "dependencies": {
+    "pxt": "^0.5.1",
+    "pxt-arcade": "^4.2.1"
+  }
+}

@@ -1,0 +1,43 @@
+{
+    "name": "Squad Quest",
+    "version": "1.0.0",
+    "description": "Team-building multiplayer game over micro:bit radio, for the Cytron ARCADE:BIT",
+    "dependencies": {
+        "hw---arcadebit": "file:hw/arcadebit",
+        "radio": "*",
+        "device": "*"
+    },
+    "files": [
+        "art.ts",
+        "save.ts",
+        "sfx.ts",
+        "leds.ts",
+        "ui.ts",
+        "net.ts",
+        "game.ts",
+        "main.ts",
+        "README.md"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#ffffff",
+        "#e43b44",
+        "#f77622",
+        "#fee761",
+        "#63c74d",
+        "#265c42",
+        "#2ce8f5",
+        "#3b6ed9",
+        "#9b4fd1",
+        "#ff6fae",
+        "#f2c19e",
+        "#7a4a2a",
+        "#c2c3d4",
+        "#6d6d84",
+        "#1b1b26"
+    ]
+}
